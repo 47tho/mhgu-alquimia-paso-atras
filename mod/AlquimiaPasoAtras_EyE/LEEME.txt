@@ -1,0 +1,34 @@
+PASO ATRÁS Y TAJO CARGADO PARA ESPADA Y ESCUDO EN ESTILO ALQUIMIA (v1.0.0)
+https://github.com/47tho/mhgu-alquimia-paso-atras
+
+Para Monster Hunter Generations Ultimate 1.4.0. Probado en MHGURecomp 0.20.5 (PC).
+Solo sustituye romfs\nativeNX\arc\player\quest\w01_m4.arc (Espada y Escudo, estilo Alquimia).
+No toca el ejecutable, ni otros estilos, ni otras armas.
+
+QUÉ HACE
+- Añade a Alquimia el paso atrás y el tajo cargado del estilo Gremio, con las mismas
+  ventanas de fotogramas. Alquimia conserva el barril y todos sus movimientos.
+- El paso atrás sale al final de los ataques. La guardia (RB) no cambia.
+- Los ataques propios de Alquimia tienen prioridad: justo después del ataque de B con
+  stick y del de B sin stick, Alquimia encadena sus propios golpes con B, así que ahí no
+  sale el paso atrás.
+
+CONTROLES (mando Xbox con botones por posición; entre paréntesis, Switch)
+- Paso atrás: durante un ataque, mantén el stick izquierdo hacia atrás y pulsa B (A).
+- Tajo cargado: durante el paso atrás, mantén B (A) y suéltalo para atacar.
+- Si sueltas B (A) antes de tiempo, sale el tajo sin carga completa.
+
+INSTALAR (MHGURecomp)
+1. Copia la carpeta AlquimiaPasoAtras_EyE dentro de la carpeta mods del recomp.
+2. Comprueba que en mods\load_order.txt aparece AlquimiaPasoAtras_EyE sin "# off:" delante.
+3. Reinicia el juego.
+En emulador o Switch (sin probar): copia el contenido de romfs en la carpeta de mods del
+juego, respetando la ruta romfs\nativeNX\arc\player\quest\w01_m4.arc.
+
+DESINSTALAR
+- Pon "# off: AlquimiaPasoAtras_EyE" en mods\load_order.txt (o borra la carpeta) y reinicia.
+  Tu partida no se modifica.
+
+No es compatible con otros mods que cambien w01_m4.arc.
+El generador (herramientas\construir.py en el repositorio) permite crear una variante en la
+que el paso atrás también sale tras los ataques de B (opción --tambien-4-y-9).
